@@ -1,0 +1,76 @@
+.test-heading {
+    color: var(--text-white);
+    font-size: 42px;
+    text-shadow: var(--text-shadow)
+}
+
+#all-testimonials {
+    border: 1px solid red;
+    width: 100%;
+    
+    display: flex;
+    flex-wrap: wrap;
+    gap: 32px;
+    max-width: 900px;
+    justify-content: center;
+}
+
+#test-form {
+    padding: 32px;
+    border-radius: 32px;
+    box-shadow: var(--card-blue-shadow);
+    background: linear-gradient(180deg, rgb(255, 255, 255)0%, rgba(144, 183, 191, 1)100%);
+display: flex;
+flex-direction: column;
+gap: 4px;
+font-weight: 600;
+width: 100%;
+max-width: 600px;
+}
+
+.rating-row{
+    border-bottom: 1px solid var(--text-black);
+    display: flex;
+    gap: 4px;
+}
+
+.t-form-input{
+    background: none;
+    border: 1px solid var(--text-black);
+    border-radius: 4px;
+    padding: 8px;
+    resize: vertical;
+    width: 100%;
+}
+
+.t-bottom-row{
+    display: flex;
+    gap: 4px;
+    align-items: center;
+
+    > label{
+        text-wrap: nowrap;
+    }
+}
+
+.t-cloud {
+    background: linear-gradient(180deg, rgb(255, 255, 255)0%, rgba(144, 183, 191, 1)100%);
+
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    padding: 32px;
+    border-radius: 64px;
+    width: 100%;
+    max-width: 250px;
+}
+
+
+.t-top {
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px solid var(--text-black);
+    align-items: center;
+}
+
+

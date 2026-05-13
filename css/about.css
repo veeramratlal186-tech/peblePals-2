@@ -1,0 +1,62 @@
+.main-content{
+    color: white;
+    display: flex;
+    justify-content: center;
+    padding: 32px;
+    font-size: xxx-large;
+}
+
+.main-c{
+    background-image: url(/assets/pebble.png);
+    min-height: 500px;
+    background-repeat: no-repeat;
+    padding: 32px;
+   
+    
+    >p {
+        font-size: larger;
+        display: flex;
+        justify-content: center;
+        color: white;
+        padding: 32px 8px;
+        
+        
+    }
+    >h3{
+        display: flex;
+        justify-content: center;
+        color: white;
+        
+    }
+
+}
+
+
+.main-h{
+    
+    >h2 {
+        font-size: larger;
+        display: flex;
+        justify-content:center ;
+        color: white;
+        padding: 32px 8px;
+        
+        
+    }
+    >h3{
+        display: flex;
+        justify-content: center;
+        color: white;
+        
+    }
+}
+
+
+
+.hi{
+    color: aqua;
+    display: flex;
+    justify-content: right;
+    align-items: center;
+}
+
