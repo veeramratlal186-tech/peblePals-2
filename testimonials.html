@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pebble Pals</title>
+    <link rel="stylesheet" href="./css/common.css">
+    <link rel="stylesheet" href="./css/testimonials.css">
+    <script src="/scripts/testimonials.js" defer></script>
+</head>
+
+<body>
+    <header class="main-header">
+        <img class="logo" src="/assets/Logo.png">
+        <nav class="nav-btn-group">
+            <a class="nav-link " href="/">home</a>
+            <a class="nav-link" href="/about.html">about</a>
+            <a class="nav-link active" href="/testimonials.html">testimonials</a>
+            <a class="nav-link" href="/adopt.html">adopt</a>
+        </nav>
+    </header>
+    <main class="main-content clouds-section">
+        <img src="/assets/cloud_small.png" class="cloud small">
+        <img src="/assets/cloud_left.png" class="cloud left">
+        <img src="/assets/cloud_right.png" class="cloud right">
+        <div class="cloud-content">
+            <h1 class="test-heading">dont just take our word for it</h1>
+            <section id="all-testimonials">
+
+                <!--this is where testimonials-->
+
+
+            </section>
+            <form id="test-form">
+                <div class="rating-row">
+                    <label class="star">
+                        <input type="radio" name="rating" value="1" checked>
+                    </label>
+                    <label class="star">
+                        <input type="radio" name="rating" value="2" checked>
+                    </label>
+                    <label class="star">
+                        <input type="radio" name="rating" value="3" checked>
+                    </label>
+                    <label class="star">
+                        <input type="radio" name="rating" value="4" checked>
+                    </label>
+                    <label class="star">
+                        <input type="radio" name="rating" value="5" checked>
+                    </label>
+
+
+
+                </div>
+                <label for="review">Message</label>
+                <textarea id="review" class="t-form-input"></textarea>
+                <div class="t-bottom-row">
+                    <label for="author">Your Name</label>
+                    <input id="author" class="t-form-input" required>
+                    <button type="submit" class="main-btn">Send</button>
+                </div>
+            </form>
+        </div>
+    </main>
+    <footer class="main-footer">
+        <p class="footer-slogan">no rocks were quarried in creation of thhis website</p>
+        <div class=" black-glass footer-main-content">
+            <div class="f-column">
+                <h2>links</h2>
+                <a class="/" href="/">terms and condition</a>
+                <a class="/" href="/">privacy pollacy</a>
+                <a class="/" href="/">contacts</a>
+            </div>
+            <div class="f-column">
+                <h2>links</h2>
+                <a href="/">facebook</a>
+                <a href="/">x.com</a>
+                <a href="/">youtube</a>
+            </div>
+
+            <div class="f-column long">
+                <h2>stay in touch</h2>
+                <p>want to be notified about new rocks rolling into our shelters<br />
+                    sign up for the newsletter <span class="news">newsletter</span>
+                </p>
+                <form class="t-form">
+                    <input type="email" class="t-input" placeholder="your email">
+                    <button type="submit" class="t-button">subscribe</button>
+                </form>
+            </div>
+        </div>
+        <div class="black-glass footer-copyright">
+            C 2025 Peble Pals- All rights reserved
+        </div>
+    </footer>
+</body>
+
+</html>
